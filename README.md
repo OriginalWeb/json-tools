@@ -1,5 +1,7 @@
 # [JSON tools](index.html)
 
+**Try online** · [JSON formatter & validator](https://originalweb.github.io/browser-tools/json-formatter/)
+
 **Validate & format** · **Minify**
 
 Check one JSON value. Formatting preserves numeric precision, duplicate keys and string escapes.

@@ -1,6 +1,6 @@
 # [JSON tools](index.html)
 
-**Try online** · [JSON formatter & validator](https://originalweb.github.io/browser-tools/json-formatter/)
+[**Browse all 20 tools**](https://originalweb.github.io/) · [JSON formatter & validator](https://originalweb.github.io/json-formatter/)
 
 **Validate & format** · **Minify**
 
